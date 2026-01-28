@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokémon WebRTC RPG</title>
+    <script src="https://cdn.socket.io/4.5.4/socket.io.min.js"></script>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: #1a1a2e;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            font-family: 'Courier New', monospace;
+        }
+        
+        #gameContainer {
+            position: relative;
+            box-shadow: 0 0 20px rgba(0,0,0,0.5);
+        }
+        
+        canvas {
+            image-rendering: pixelated;
+            background: #87CEEB;
+            border: 4px solid #333;
+        }
+        
+        .controls {
+            position: absolute;
+            bottom: -60px;
+            left: 0;
+            right: 0;
+            color: #fff;
+            text-align: center;
+            font-size: 14px;
+        }
+        
+        .chat {
+            position: absolute;
+            right: -320px;
+            top: 0;
+            width: 300px;
+            height: 480px;
+            background: rgba(0,0,0,0.8);
+            border: 2px solid #333;
+            border-radius: 8px;
+            display: flex;
+            flex-direction: column;
+            padding: 10px;
+        }
+        
+        .chat-messages {
+            flex: 1;
+            overflow-y: auto;
+            color: #fff;
+            font-size: 12px;
+            margin-bottom: 10px;
+        }
+        
+        .chat-input {
+            padding: 8px;
+            background: #222;
+            border: 1px solid #444;
+            color: #fff;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+    <div id="gameContainer">
+        <canvas id="gameCanvas" width="640" height="480"></canvas>
+        <div class="controls">
+            Use Arrow Keys or WASD to move • Space to interact
+        </div>
+        <div class="chat">
+            <div class="chat-messages" id="chatMessages"></div>
+            <input type="text" class="chat-input" placeholder="Press Enter to chat..." disabled>
+        </div>
+    </div>
+    
+    <script src="dist/main.js"></script>
+</body>
+</html>
