@@ -1,4 +1,4 @@
-import { Game } from './Game';
+import { Game } from './Game.js';
 
 document.addEventListener('DOMContentLoaded', () => {
   const urlParams = new URLSearchParams(window.location.search);

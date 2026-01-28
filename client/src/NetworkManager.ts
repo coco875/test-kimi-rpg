@@ -1,4 +1,4 @@
-import { PlayerState, NetworkMessage } from './types';
+import { PlayerState, NetworkMessage } from './types.js';
 
 export class NetworkManager {
   private peers: Map<string, RTCPeerConnection> = new Map();

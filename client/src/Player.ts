@@ -1,4 +1,4 @@
-import { PlayerState, Vector2, TILE_SIZE, MOVE_SPEED } from './types';
+import { PlayerState, Vector2, TILE_SIZE, MOVE_SPEED } from './types.js';
 
 export class Player {
   state: PlayerState;

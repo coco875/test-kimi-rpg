@@ -1,5 +1,5 @@
-import { Player } from './Player';
-import { TILE_SIZE, MAP_WIDTH, MAP_HEIGHT } from './types';
+import { Player } from './Player.js';
+import { TILE_SIZE, MAP_WIDTH, MAP_HEIGHT } from './types.js';
 
 export class Renderer {
   private canvas: HTMLCanvasElement;

@@ -1,7 +1,7 @@
-import { NetworkManager } from './NetworkManager';
-import { Renderer } from './Renderer';
-import { Player } from './Player';
-import { InputState, PlayerState, NetworkMessage, MAP_WIDTH, MAP_HEIGHT } from './types';
+import { NetworkManager } from './NetworkManager.js';
+import { Renderer } from './Renderer.js';
+import { Player } from './Player.js';
+import { InputState, PlayerState, NetworkMessage, MAP_WIDTH, MAP_HEIGHT } from './types.js';
 
 export class Game {
   private network: NetworkManager;
